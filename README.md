@@ -14,7 +14,7 @@
    - **Claude Code:** ZIP을 풀어 나온 `instagram-naver-demand` 폴더를 `~/.claude/skills/`에 넣습니다. Windows는 `C:\Users\사용자이름\.claude\skills\`입니다.
 3. Apify 연결하기
    - **claude.ai:** Customize → Connectors → Discover에서 "Apify"를 찾아 Plugin 표시가 있는 것을 추가하고, Connect를 눌러 로그인합니다. ([공식 안내](https://docs.apify.com/integrations/claude-ai))
-   - **Claude Code:** `/plugin install apify`를 실행한 뒤 `/mcp`에서 `plugin:apify:apify`를 켜고 로그인합니다. ([공식 안내](https://docs.apify.com/integrations/claude-code-cli))
+   - **Claude Code:** 터미널에서 `claude mcp add --transport http -s user apify https://mcp.apify.com`을 실행합니다. Claude Code를 새로 열고 `/mcp`에서 `apify`를 골라 로그인합니다. ([공식 안내](https://github.com/apify/apify-mcp-server))
 
 ## 비용
 

@@ -12,7 +12,7 @@ description: 브랜드 인스타그램에서 반응이 좋은 제품을 고르�
 Apify 커넥터의 도구 세 개를 씁니다: `call-actor`(실행), `get-actor-run`(상태 확인), `get-dataset-items`(결과 읽기). 없으면 멈추고 연결 방법을 알려 주세요.
 
 - claude.ai: Customize → Connectors → Discover에서 "Apify" 검색 → **Plugin** 표시가 있는 항목 추가 → Connect → Apify 로그인 ([안내](https://docs.apify.com/integrations/claude-ai))
-- Claude Code: `/plugin install apify` → `/mcp`에서 `plugin:apify:apify`를 켜고 로그인
+- Claude Code: 터미널에서 `claude mcp add --transport http -s user apify https://mcp.apify.com` 실행 → Claude Code를 새로 열고 `/mcp`에서 `apify`를 골라 로그인 ([안내](https://github.com/apify/apify-mcp-server))
 
 도구가 없다고 웹 검색이나 기억으로 숫자를 채우지 마세요. 출처가 다른 숫자가 섞이면 표를 믿을 수 없습니다.
 
